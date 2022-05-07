@@ -32,17 +32,24 @@
 
 - `cd back-end/`
 - `npm i` (o comando é apenas necessário antes de rodar o servidor pela primeira vez, ou após atualizarmos a versão de alguma biblioteca, ou adicionar uma biblioteca nova ao projeto)
-- `npm run start`
-
+- Faça download dos arquivos `.env` através do [link](https://drive.google.com/drive/folders/1JZTNsiVrzEWFmvPWtYvG8mYS8WBMNOtK?usp=sharing) e o salve dentro de `/back_end`
+    - Peça permissão para acessar o arquivo do drive!
+- Para iniciar o servidor
+    - com o banco local, modo desenvolvimento: `npm run start:dev`
+    - com o banco da staging, modo homologação: `npm run start:staging`
+    - com o banco da produção, modo produção: `npm run start:prod`
+- O servidor estará up na porta 3000
 
 ## Mobile
 - `npm install -g @ionic/cli@6.19.0` (o comando é necessário apenas no primeiro setup)
 - `cd mobile/Interpretari/`
 - `npm i` (o comando é necessário apenas no primeiro setup, ou após atualizarmos a versão de alguma biblioteca, ou adicionar uma biblioteca nova ao projeto)
 - `ionic serve`
+- O servidor estará up na porta 8100
 
 ## Front-web
 - `npm install -g @angular/cli@13.3.2` (o comando é necessário apenas no primeiro setup)
 - `cd front_web/Interpretari/`
 - `npm i` (o comando é necessário apenas no primeiro setup, ou após atualizarmos a versão de alguma biblioteca, ou adicionar uma biblioteca nova ao projeto)
 - `ng serve`
+- O servidor estará up na porta 4200
