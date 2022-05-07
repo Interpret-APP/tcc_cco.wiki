@@ -1,3 +1,8 @@
+## Git
+- Instale o [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git), em sua versão mais recente
+- Abra o terminal e navega para a pasta que você deseja colocar o repositório do projeto
+    - Rode o comando `git clone https://github.com/Interpret-APP/tcc_cco.wiki.git` 
+
 ## Node.js
 
 - O projeto utiliza a versão 16.14.2 do Node.js
