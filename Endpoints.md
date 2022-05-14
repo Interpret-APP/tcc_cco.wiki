@@ -36,15 +36,15 @@
 
 A seguir, alguns dos códigos mais úteis para utilização no status das respostas a serem retornadas pelos endpoints. Fonte: [MDN Web Docs](https://developer.mozilla.org/pt-BR/docs/Web/HTTP/Status)
 
-| **Código** | **Descrição**         | **Significado**                                                                               | **** | **** | **** |
-|------------|-----------------------|-----------------------------------------------------------------------------------------------|------|------|------|
-| **200**    | OK                    | Requisição bem sucedida.                                                                      |      |      |      |
-| **201**    | Created               | Requisição bem sucedida e novo recurso criado. Muito utilizado como resposta a chamadas POST. |      |      |      |
-| **400**    | Bad Request           | Requisição inválida.                                                                          |      |      |      |
-| **401**    | Unauthorized          | Cliente não autenticado (a expressão "unauthorized" está mal empregada pelo standard).        |      |      |      |
-| **403**    | Forbidden             | Cliente sem direitos de acesso. Ou seja, mesmo entando autenticado, não está autorizado.      |      |      |      |
-| **404**    | Not Found             | O servidor não localizou o recurso solicitado.                                                |      |      |      |
-| **500**    | Internal Server Error | O servidor não conseguiu processar o chamado por erro interno.                                |      |      |      |
+| **Código** | **Descrição**         | **Significado**                                                                               |
+|------------|-----------------------|-----------------------------------------------------------------------------------------------|
+| **200**    | OK                    | Requisição bem sucedida.                                                                      |
+| **201**    | Created               | Requisição bem sucedida e novo recurso criado. Muito utilizado como resposta a chamadas POST. |
+| **400**    | Bad Request           | Requisição inválida.                                                                          |
+| **401**    | Unauthorized          | Cliente não autenticado (a expressão "unauthorized" está mal empregada pelo standard).        |
+| **403**    | Forbidden             | Cliente sem direitos de acesso. Ou seja, mesmo entando autenticado, não está autorizado.      |
+| **404**    | Not Found             | O servidor não localizou o recurso solicitado.                                                |
+| **500**    | Internal Server Error | O servidor não conseguiu processar o chamado por erro interno.                                |
 
 
 
