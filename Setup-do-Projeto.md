@@ -16,6 +16,7 @@
     - Faça a instalação do [asdf](http://asdf-vm.com/guide/getting-started.html#core-installation-complete) 
         - A instalação varia de acordo com o tipo de sistema operacional e terminal utilizados 
     - Faça a instação do node via asdf. A instalação é padrão para todos os sistemas operacinais. Listei o passo a passo abaixo, mas caso prefira, pode seguir o tutorial pelo [site](https://github.com/asdf-vm/asdf-nodejs)
+        - `asdf plugin add nodejs https://github.com/asdf-vm/asdf-nodejs.git`
         - `asdf install nodejs 16.14.2`
         -  Para tornar essa versão do node.js global utilize o comando
             - `asdf global nodejs 16.14.2`  
