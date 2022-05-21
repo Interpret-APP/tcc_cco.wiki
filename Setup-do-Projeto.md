@@ -3,6 +3,10 @@
 - Abra o terminal e navega para a pasta que você deseja colocar o repositório do projeto
     - Rode o comando `git clone https://github.com/Interpret-APP/tcc_cco.wiki.git` 
 
+# PostgreSQL
+- As instruções de instação podem ser encontradas no [link](https://www.postgresql.org/download/), pois variam de acordo com o seu sistema operacional
+- As instruções de como começar a trabalhar com o Postgres podem ser encontradas no [link](https://www.postgresqltutorial.com/postgresql-getting-started/)
+
 ## Node.js
 
 - O projeto utiliza a versão 16.14.2 do Node.js
@@ -40,6 +44,7 @@
 - `npm i` (o comando é apenas necessário antes de rodar o servidor pela primeira vez, ou após atualizarmos a versão de alguma biblioteca, ou adicionar uma biblioteca nova ao projeto)
 - Faça download dos arquivos `.env` através do [link](https://drive.google.com/drive/folders/1JZTNsiVrzEWFmvPWtYvG8mYS8WBMNOtK?usp=sharing) e o salve dentro de `/back_end`
     - Peça permissão para acessar o arquivo do drive!
+    - Talvez seja necessário altera o arquivo `.env` de acordo com seu usuário, senha e database do seu banco postgres rodando localmente ;)
 - Para iniciar o servidor
     - com o banco local, modo desenvolvimento: `npm run start:dev`
     - com o banco da staging, modo homologação: `npm run start:staging`
